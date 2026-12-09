@@ -1,0 +1,7 @@
+
+.search-area, .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0; }
+.search-area input { min-width: min(260px, 100%); padding: 8px; }
+.search-area button, .filters button, .like-button, #clearLikes { padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--text); cursor: pointer; }
+.result { display: grid; gap: 8px; margin: 12px 0; }
+.result article { padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.result p { margin: 3px 0; }
