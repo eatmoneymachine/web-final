@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOVIE FOOD MAP</title>
+<link rel="stylesheet" href="../../common.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main>
+<h1>MOVIE FOOD MAP</h1>
+<p>영화관을 선택하고 반경 500m 이내 음식점을 찾아보세요.</p>
+<div class="search-area">
+<label for="theaterQuery">영화관 이름</label>
+<input id="theaterQuery" type="search" placeholder="예: CGV 대전">
+<button id="searchTheater" type="button">영화관 검색</button>
+</div>
+<section id="theaterResults" class="result"></section>
+<section id="foodArea" hidden>
+<h2 id="selectedTheater">선택한 영화관</h2>
+<div class="filters">
+<button type="button" data-food="all">전체</button>
+<button type="button" data-food="한식">한식</button>
+<button type="button" data-food="중식">중식</button>
+<button type="button" data-food="일식">일식</button>
+<button type="button" data-food="양식">양식</button>
+<button type="button" data-food="분식">분식</button>
+<button type="button" data-food="기타">기타</button>
+<button type="button" data-food="cafe">카페</button>
+</div>
+<section id="foodResults" class="result"></section>
+</section>
+</main>
+<footer id="site-footer"><p>자료 출처: 카카오 로컬 API</p></footer>
+<script src="../../config.js"></script>
+<script src="keys.js"></script>
+<script src="../../common.js"></script>
+<script src="app.js"></script>
+</body></html>

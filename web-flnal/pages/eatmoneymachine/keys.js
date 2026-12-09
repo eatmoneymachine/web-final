@@ -1,0 +1,3 @@
+const KEYS = {
+  KAKAO_REST_API_KEY: "e418668debaa61abe8df86f665905267",
+};
